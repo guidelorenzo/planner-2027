@@ -1,0 +1,2 @@
+# Sem esta linha a Cloudflare também leva a /prompt/, mas com 308. Fica o 301 de sempre.
+/prompt /prompt/ 301

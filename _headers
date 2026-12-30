@@ -1,0 +1,6 @@
+# "no-transform": sem isto a Cloudflare põe um script de estatística dela dentro das páginas, e a regra de segurança do
+# app o recusa com erro. Só nas páginas: nos outros arquivos, desligaria a compressão.
+/
+  Cache-Control: public, max-age=0, must-revalidate, no-transform
+/prompt/
+  Cache-Control: public, max-age=0, must-revalidate, no-transform
